@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InterviewPrep AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>💼 InterviewPrep AI</h1>
+
+<div class="stats">
+<div><h2 id="total">0</h2><p>Questions</p></div>
+<div><h2 id="learned">0</h2><p>Learned</p></div>
+</div>
+
+<input id="question" placeholder="Interview Question">
+
+<textarea id="answer" placeholder="Answer"></textarea>
+
+<select id="category">
+<option>Java</option>
+<option>JavaScript</option>
+<option>SQL</option>
+<option>Networking</option>
+<option>HR</option>
+</select>
+
+<button onclick="addQuestion()">Add Question</button>
+
+<input id="search" placeholder="Search..." onkeyup="renderQuestions()">
+
+<div id="questions"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
